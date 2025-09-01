@@ -1,0 +1,38 @@
+
+# .gitignore for Bank Account Management System (Spring Boot + React)
+
+# Backend (Java Spring Boot)
+/backend/target/
+/backend/.classpath
+/backend/.project
+/backend/.settings/
+/backend/.idea/
+/backend/*.iml
+/backend/logs/
+/backend/.mvn/
+/backend/.DS_Store
+
+# Frontend (React)
+/frontend/node_modules/
+/frontend/build/
+/frontend/.env
+/frontend/.DS_Store
+/frontend/.idea/
+/frontend/*.iml
+
+# General
+*.log
+*.tmp
+*.swp
+.DS_Store
+.idea/
+*.iml
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+tools/
